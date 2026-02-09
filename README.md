@@ -1,16 +1,38 @@
-# practice_app
+# Flutter Notes App
 
-A new Flutter project.
+A Flutter-based Notes application that allows users to create, update,
+and delete notes using **SQLite** for local data persistence.
+
+---
+
+## Features
+
+- Add new notes
+- Edit existing notes
+- Delete notes
+- Local database using SQLite
+- Clean and simple UI
+
+---
+
+## Tech Stack
+
+- Flutter
+- Dart
+- SQLite (sqflite)
+- Material UI
+
+---
+
+## Packages Used
+
+- sqflite
+- path_provider
+
+---
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Clone the repository
+```bash
+git clone https://github.com/mahmaddev25-star/flutter_notes_app.git
